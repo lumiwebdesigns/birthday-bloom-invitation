@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloom Birthday Invitation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Music -->
+  <audio id="music" loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Music Button -->
+  <button id="musicBtn" class="music">🎵</button>
+
+  <!-- ================= PAGE 1 ================= -->
+
+  <section id="page1" class="page active">
+
+    <div class="glass">
+
+      <img src="birthday.jpg" class="profile">
+
+      <p class="tag">YOU'RE INVITED</p>
+
+      <h1>EMMA'S</h1>
+
+      <h2>18th Birthday</h2>
+
+      <p class="text">
+        A magical evening filled with cake, laughter and unforgettable memories.
+      </p>
+
+      <button id="acceptBtn" class="btn">
+        Accept Invitation 🎀
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- ================= PAGE 2 ================= -->
+
+  <section id="page2" class="page">
+
+    <div class="glass">
+
+      <h2>🌸 Mystery Task</h2>
+
+      <p>Find my favorite flower to unlock the invitation.</p>
+
+      <div class="flowers">
+
+        <button class="flower wrong">🌹 Rose</button>
+
+        <button class="flower correct">🌸 Sakura</button>
+
+        <button class="flower wrong">🌼 Daisy</button>
+
+      </div>
+
+      <p id="taskMsg"></p>
+
+    </div>
+
+  </section>
+
+  <!-- ================= PAGE 3 ================= -->
+
+  <section id="page3" class="page">
+
+    <div class="glass invite">
+
+      <div class="balloons">🎈 🎉 🎈</div>
+
+      <img src="Happy birthday to me❤️.jpeg" class="partyPic">
+
+      <h1>Birthday Celebration</h1>
+
+      <div class="details">
+
+        <div class="row">
+          <span>🎂 Birthday Girl</span>
+          <strong>Emma Watson</strong>
+        </div>
+
+        <div class="row">
+          <span>🎈 Age</span>
+          <strong>18</strong>
+        </div>
+
+        <div class="row">
+          <span>📅 Date</span>
+          <strong>20 August 2026</strong>
+        </div>
+
+        <div class="row">
+          <span>🕖 Time</span>
+          <strong>7:00 PM</strong>
+        </div>
+
+        <div class="row">
+          <span>📍 Venue</span>
+          <strong>Rose Garden Hall</strong>
+        </div>
+
+        <div class="row">
+          <span>👗 Dress Code</span>
+          <strong>Pastel Pink</strong>
+        </div>
+
+      </div>
+
+      <div class="countdown">
+        ⏳ 3 DAYS LEFT
+      </div>
+
+      <button id="finishBtn" class="btn">
+  Save The Date ❤️
+</button>
+
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
